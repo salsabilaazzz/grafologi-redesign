@@ -1,0 +1,489 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #eaf7ff;
+  color: #171717;
+}
+
+/* =========================
+   HERO WRAPPER
+========================= */
+
+.hero {
+  min-height: 100vh;
+  padding: 0 7%;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 25%,
+      rgba(255, 229, 139, 0.45),
+      transparent 24%
+    ),
+    #eaf7ff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.1);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #111;
+}
+
+.logo span {
+  color: #5aaed6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 38px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #171717;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #5aaed6;
+}
+
+.nav-button {
+  background: #fff;
+  border: 1px solid #5aaed6;
+  color: #171717;
+  padding: 10px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.nav-button:hover {
+  background: #5aaed6;
+  color: #fff;
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  min-height: calc(100vh - 88px);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 700px;
+}
+
+/* Small title */
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #4d9ac1;
+  background: #d8f0fc;
+  padding: 9px 14px;
+  border-radius: 30px;
+  margin-bottom: 24px;
+}
+
+/* Main title */
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 5vw, 76px);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -2px;
+  color: #111;
+}
+
+h1 span {
+  color: #111;
+  font-style: italic;
+}
+
+/* Subtitle */
+
+h2 {
+  margin-top: 26px;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* Description */
+
+.description {
+  margin-top: 17px;
+  max-width: 560px;
+  color: #555;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* =========================
+   CTA BUTTON
+========================= */
+
+.cta {
+  display: block;
+  margin: 32px auto 0;
+
+  border: none;
+  background: #f6da73;
+  color: #171717;
+
+  padding: 16px 30px;
+  border-radius: 40px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(246, 218, 115, 0.25);
+}
+
+.cta span {
+  margin-left: 15px;
+  font-size: 18px;
+}
+
+.cta:hover {
+  transform: translateY(-4px);
+  background: #5aaed6;
+  color: white;
+  box-shadow: 0 12px 25px rgba(90, 174, 214, 0.25);
+}
+
+/* =========================
+   VISUAL AREA
+========================= */
+
+.hero-visual {
+  position: relative;
+
+  /* dibuat lebih kecil */
+  height: 400px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Paper */
+
+.paper-card {
+  width: 260px;
+  height: 330px;
+
+  background: #fffdf8;
+
+  border-radius: 8px;
+
+  box-shadow:
+    18px 20px 45px rgba(68, 125, 153, 0.15);
+
+  transform: rotate(4deg);
+
+  padding: 55px 35px;
+
+  position: relative;
+}
+
+.paper-card::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 20px;
+
+  border: 1px solid #b9def0;
+
+  border-radius: 4px;
+}
+
+/* Handwriting */
+
+.handwriting {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  line-height: 1.4;
+  font-style: italic;
+
+  color: #222;
+
+  position: relative;
+}
+
+/* Signature */
+
+.signature {
+  position: absolute;
+
+  bottom: 42px;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  color: #6a6a6a;
+}
+
+/* =========================
+   FLOATING CARDS
+========================= */
+
+.floating-card {
+  position: absolute;
+
+  background: #fff;
+
+  box-shadow:
+    0 12px 30px rgba(68, 125, 153, 0.15);
+
+  padding: 15px 19px;
+
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 12px;
+
+  border: 2px solid #f4dc7d;
+}
+
+.floating-card strong {
+  font-family: "Playfair Display", serif;
+
+  font-size: 23px;
+
+  color: #111;
+}
+
+.floating-card span {
+  font-size: 10px;
+
+  color: #666;
+
+  margin-top: 3px;
+}
+
+.traits {
+  top: 40px;
+  right: 20px;
+}
+
+.certified {
+  bottom: 35px;
+  left: 20px;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  border-top: 1px solid rgba(23, 23, 23, 0.1);
+
+  padding: 30px 0 40px;
+
+  gap: 40px;
+}
+
+.feature {
+  display: flex;
+
+  gap: 18px;
+}
+
+.feature > span {
+  font-size: 11px;
+
+  color: #4d9ac1;
+
+  font-weight: 700;
+}
+
+.feature strong {
+  font-family: "Playfair Display", serif;
+
+  font-size: 18px;
+
+  color: #111;
+}
+
+.feature p {
+  margin-top: 6px;
+
+  color: #666;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .hero {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+
+    padding: 70px 0;
+
+    gap: 30px;
+  }
+
+  .hero-text {
+    text-align: center;
+
+    margin: auto;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-visual {
+    height: 370px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+
+    padding-bottom: 50px;
+  }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+  .navbar {
+    height: 75px;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .nav-button {
+    padding: 8px 16px;
+
+    font-size: 12px;
+  }
+
+  h1 {
+    font-size: 43px;
+
+    letter-spacing: -1px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .cta {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-visual {
+    height: 340px;
+  }
+
+  .paper-card {
+    width: 220px;
+    height: 285px;
+
+    padding: 45px 30px;
+  }
+
+  .paper-card::before {
+    inset: 17px;
+  }
+
+  .handwriting {
+    font-size: 24px;
+  }
+
+  .signature {
+    bottom: 32px;
+  }
+
+  .traits {
+    top: 25px;
+    right: 0;
+  }
+
+  .certified {
+    bottom: 20px;
+    left: 0;
+  }
+
+  .floating-card {
+    padding: 12px 15px;
+  }
+
+  .floating-card strong {
+    font-size: 20px;
+  }
+}
